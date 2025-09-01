@@ -10,7 +10,7 @@ import Terminal from './pages/Terminal';
 import Settings from './pages/Settings';
 import Header from './components/Header';
 import Sidebar from './components/Sidebar';
-import { AuthProvider, useAuth } from './hooks/useAuth';
+import { AuthProvider, useAuth } from './hooks/useAuth.tsx';
 import { ToastContainer } from './components/ToastContainer';
 
 const queryClient = new QueryClient({

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Users, Search, Filter, Download, Eye, Edit, Trash2 } from 'lucide-react';
+import { Users as UsersIcon, Search, Filter, Download, Eye, Edit, Trash2 } from 'lucide-react';
 
 interface User {
   id: string;
